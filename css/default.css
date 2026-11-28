@@ -11542,3 +11542,88 @@ html[lang="zh"] .content ol + p {
     min-width: 0;
   }
 }
+:root {
+  color-scheme: light dark;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --afml-dark-bg: #111923;
+    --afml-dark-surface: #1b2633;
+    --afml-dark-raised: #233244;
+    --afml-dark-text: #e2eaf2;
+    --afml-dark-muted: #b3c0cf;
+    --afml-dark-accent: #aecbec;
+    --afml-dark-link: #9fc5ee;
+    --afml-dark-link-hover: #d4e8ff;
+    --afml-dark-border: #46586d;
+  }
+  html,
+  body {
+    background-color: var(--afml-dark-bg);
+    color: var(--afml-dark-text);
+  }
+  .navbar-main,
+  .footer,
+  .card {
+    background-color: var(--afml-dark-surface);
+    color: var(--afml-dark-text);
+  }
+  .navbar-main .navbar-menu {
+    background-color: transparent;
+  }
+  .navbar-logo img,
+  .lab-title-logo {
+    filter: brightness(1.9);
+  }
+  .article .content .home-layout .home-news {
+    background-color: var(--afml-dark-raised);
+  }
+  .content,
+  .content p,
+  .content strong.person,
+  .navbar-main .navbar-item {
+    color: var(--afml-dark-text);
+  }
+  .content h1,
+  .content h2,
+  .content h3,
+  .content h4,
+  .content h5,
+  .content h6 {
+    color: var(--afml-dark-text);
+  }
+  article.article .content h1,
+  .content strong:not(.normal):not(.person),
+  .content b:not(.normal),
+  .navbar-main .navbar-item.is-active {
+    color: var(--afml-dark-accent);
+  }
+  .article .content figure figcaption,
+  .footer .has-text-grey {
+    color: var(--afml-dark-muted) !important;
+  }
+  a {
+    color: var(--afml-dark-link);
+  }
+  .content a strong,
+  .content a b,
+  .content a em {
+    color: inherit;
+  }
+  a:hover,
+  a:focus-visible {
+    color: var(--afml-dark-link-hover);
+  }
+  .navbar-main .navbar-item:hover,
+  .navbar-main .navbar-item:focus-visible {
+    background-color: var(--afml-dark-raised);
+    color: var(--afml-dark-link-hover);
+  }
+  a:focus-visible {
+    outline: 2px solid var(--afml-dark-link);
+    outline-offset: 2px;
+  }
+  hr {
+    background-color: var(--afml-dark-border);
+  }
+}
