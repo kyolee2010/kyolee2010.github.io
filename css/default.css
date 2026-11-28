@@ -11547,13 +11547,14 @@ html[lang="zh"] .content ol + p {
 }
 @media (prefers-color-scheme: dark) {
   :root {
-    --afml-dark-bg: #111923;
-    --afml-dark-surface: #1b2633;
-    --afml-dark-raised: #233244;
+    --afml-dark-bg: #1e1e1e;
+    --afml-dark-surface: #2e2e2e;
+    --afml-dark-raised: #3d3d3d;
     --afml-dark-text: #e2eaf2;
     --afml-dark-muted: #b3c0cf;
-    --afml-dark-accent: #aecbec;
+    --afml-dark-heading: #f0f0f0;
     --afml-dark-link: #9fc5ee;
+    --afml-dark-emphasis-link: #aecbec;
     --afml-dark-link-hover: #d4e8ff;
     --afml-dark-border: #46586d;
   }
@@ -11562,11 +11563,13 @@ html[lang="zh"] .content ol + p {
     background-color: var(--afml-dark-bg);
     color: var(--afml-dark-text);
   }
-  .navbar-main,
   .footer,
   .card {
     background-color: var(--afml-dark-surface);
     color: var(--afml-dark-text);
+  }
+  .navbar-main {
+    background-color: var(--afml-dark-raised);
   }
   .navbar-main .navbar-menu {
     background-color: transparent;
@@ -11594,9 +11597,13 @@ html[lang="zh"] .content ol + p {
   }
   article.article .content h1,
   .content strong:not(.normal):not(.person),
-  .content b:not(.normal),
-  .navbar-main .navbar-item.is-active {
-    color: var(--afml-dark-accent);
+  .content b:not(.normal) {
+    color: var(--afml-dark-heading);
+  }
+  .navbar-main .navbar-item.is-active,
+  .content a strong:not(.normal):not(.person),
+  .content a b:not(.normal) {
+    color: var(--afml-dark-emphasis-link);
   }
   .article .content figure figcaption,
   .footer .has-text-grey {
