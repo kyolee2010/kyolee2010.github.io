@@ -11017,6 +11017,70 @@ a.article-nav-next span {
     max-height: 22px;
   }
 }
+.navbar-main .navbar-facilities {
+  position: relative;
+  align-self: stretch;
+}
+.navbar-main .navbar-facilities summary {
+  height: 100%;
+  cursor: pointer;
+  list-style: none;
+  gap: 0.35em;
+}
+.navbar-main .navbar-facilities summary::-webkit-details-marker {
+  display: none;
+}
+.navbar-main .navbar-facilities summary:after {
+  content: '';
+  width: 0.42em;
+  height: 0.42em;
+  border-right: 1px solid currentColor;
+  border-bottom: 1px solid currentColor;
+  transform: translateY(-0.12em) rotate(45deg);
+}
+.navbar-main .navbar-facilities[open] summary:after {
+  transform: translateY(0.1em) rotate(225deg);
+}
+.navbar-main .navbar-facilities-links {
+  position: absolute;
+  z-index: 1;
+  top: 100%;
+  left: 50%;
+  transform: translateX(-50%);
+  min-width: 12rem;
+  width: max-content;
+  max-width: min(24rem, calc(100vw - 1rem));
+  max-height: min(70vh, 26rem);
+  overflow-y: auto;
+  padding: 0.3rem;
+  margin: 0;
+  list-style: none;
+  border: 1px solid #ddd;
+  border-radius: 0.4rem;
+  background: #fff;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+}
+.navbar-main .navbar-facilities-links a {
+  display: block;
+  padding: 0.45rem 0.65rem;
+  white-space: normal;
+  line-height: 1.3;
+}
+.navbar-main .navbar-facilities-links a:hover,
+.navbar-main .navbar-facilities-links a:focus-visible {
+  background: #f0f4fa;
+}
+@media screen and (max-width: 768px) {
+  .navbar-main .navbar-facilities {
+    position: static;
+  }
+  .navbar-main .navbar-facilities-links {
+    width: min(22rem, calc(100vw - 1rem));
+  }
+}
+.article h2:target {
+  scroll-margin-top: 6rem;
+}
 footer.footer {
   font-size: 0.82em;
   padding: 0.35rem 1rem;

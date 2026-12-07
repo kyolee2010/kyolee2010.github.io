@@ -1,5 +1,21 @@
 /* eslint-disable node/no-unsupported-features/node-builtins */
 (function($, moment, ClipboardJS, config) {
+    const facilities = document.querySelector('.navbar-facilities');
+    if (facilities) {
+        const trigger = facilities.querySelector('summary');
+        facilities.querySelectorAll('.navbar-facilities-links a').forEach(link => {
+            link.addEventListener('click', () => { facilities.open = false; });
+        });
+        facilities.addEventListener('keydown', event => {
+            if (event.key === 'Escape' && facilities.open) {
+                facilities.open = false;
+                trigger.focus();
+            }
+        });
+        document.addEventListener('click', event => {
+            if (facilities.open && !facilities.contains(event.target)) facilities.open = false;
+        });
+    }
     if (typeof moment === 'function') {
         $('.article-meta time').each(function() {
             $(this).text(moment($(this).attr('datetime')).fromNow());
